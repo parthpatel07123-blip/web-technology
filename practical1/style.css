@@ -1,0 +1,215 @@
+/* =========================================
+   1. CSS Variables & Base Reset
+   ========================================= */
+:root {
+    --primary-green: #2d6a4f;
+    --dark-green: #1b4332;
+    --light-green: #d8f3dc;
+    --accent-amber: #d4a373;
+    --bg-cream: #faf9f6;
+    --text-dark: #2b2d42;
+    --text-muted: #555b6e;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--bg-cream);
+}
+
+/* =========================================
+   2. Header & Primary Navigation
+   ========================================= */
+header {
+    background-color: var(--dark-green);
+    color: var(--white);
+    padding: 1.5rem 5%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 1.75rem;
+    letter-spacing: 0.5px;
+}
+
+header p {
+    font-size: 0.9rem;
+    color: var(--light-green);
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+header nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.4rem 0.6rem;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+header nav a:hover,
+header nav a:focus {
+    background-color: var(--primary-green);
+}
+
+/* =========================================
+   3. Main Content Layout & Sections
+   ========================================= */
+main {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    display: grid;
+    gap: 2.5rem;
+}
+
+section,
+aside {
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: var(--dark-green);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--light-green);
+}
+
+h3 {
+    color: var(--primary-green);
+    font-size: 1.15rem;
+    margin-bottom: 0.4rem;
+}
+
+p {
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+}
+
+/* =========================================
+   4. Products Grid (<article> Cards)
+   ========================================= */
+#products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+#products h2 {
+    grid-column: 1 / -1;
+}
+
+#products article {
+    background-color: var(--bg-cream);
+    padding: 1.25rem;
+    border-left: 4px solid var(--primary-green);
+    border-radius: 6px;
+}
+
+/* =========================================
+   5. Services List
+   ========================================= */
+#services ul {
+    list-style-position: inside;
+    display: grid;
+    gap: 0.75rem;
+    color: var(--text-muted);
+}
+
+#services li strong {
+    color: var(--text-dark);
+}
+
+/* =========================================
+   6. Featured Offerings (<aside>)
+   ========================================= */
+aside#featured {
+    background-color: var(--light-green);
+    border: 1px solid var(--primary-green);
+}
+
+aside#featured h2 {
+    border-bottom-color: var(--primary-green);
+}
+
+aside#featured time {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--dark-green);
+    background-color: var(--white);
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+}
+
+/* =========================================
+   7. Contact Information (<address>)
+   ========================================= */
+address {
+    font-style: normal;
+}
+
+address a {
+    color: var(--primary-green);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+address a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   8. Footer
+   ========================================= */
+footer {
+    background-color: var(--dark-green);
+    color: var(--light-green);
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 3rem;
+}
+
+footer p {
+    color: var(--light-green);
+    font-size: 0.9rem;
+}
+
+footer nav {
+    margin-top: 0.5rem;
+}
+
+footer nav a {
+    color: var(--white);
+    text-decoration: none;
+    margin: 0 0.5rem;
+    font-size: 0.9rem;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+}
